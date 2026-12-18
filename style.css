@@ -1,0 +1,291 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Tenor+Sans&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.head__logo {
+    width: 135px;
+    height: 17px;
+    margin-top: 38px;
+    margin-left: 80px;
+}
+
+.head__box__text {
+    font-weight: 400;
+    font-size: 14px;
+    font-family: Libre Franklin, sans-serif;
+}
+
+.head__box {
+    display: flex;
+    margin-left: 1065px;
+    gap: 40px;
+    margin-top: -20px;
+}
+
+hr {
+    margin-top: 32px;
+    color: #E6E6E6;
+}
+
+.head__section__foto img {
+    width: 721px;
+    height: 474px;
+    margin-top: 77px;
+    margin-left: 128px;
+}
+
+
+.head__section__title {
+    opacity: 20%;
+    font-weight: 400;
+    font-size: 10px;
+    font-family: Libre Franklin, sans-serif;
+    margin-left: 50px;
+    margin-top: 83px;
+}
+
+
+.head__section__text {
+    font-weight: 400;
+    font-size: 36px;
+    font-family: Tenor Sans, serif;
+    margin-top: 18px;
+    width: 480px;
+    margin-left: 50px;
+}
+
+.head__section__lorem {
+    color: #666666;
+    font-weight: 400;
+    font-size: 16px;
+    font-family: Source Serif Pro, sans-serif;
+    margin-top: 27px;
+    width: 400px;
+    margin-left: 50px;
+}
+
+.head__section__lord {
+    font-weight: 700;
+    font-size: 10px;
+    font-family: Libre Franklin, sans-serif;
+    color: black;
+    margin-top: 28px;
+    margin-left: 50px;
+}
+
+.head__section {
+    display: flex;
+}
+
+.middle__section__foto {
+    width: 387px;
+    height: 254px;
+    margin-top: 43px;
+    margin-left: 90px;
+}
+
+.middle__section__title {
+    color: #999999;
+    font-weight: 400;
+    font-size: 10px;
+    font-family: Libre Franklin, sans-serif;
+    margin-top: 24px;
+    margin-left: 90px;
+}
+
+.middle__section__text {
+    font-weight: 400;
+    font-size: 20px;
+    font-family: Tenor Sans, sans-serif;
+    color: #000000;
+    margin-top: 18px;
+    margin-left: 90px;
+    width: 390px;
+}
+
+.middle__section__lord {
+    font-weight: 700;
+    font-size: 10px;
+    font-family: Libre Franklin, sans-serif;
+    color: black;
+    margin-top: 15px;
+    margin-left: 90px;
+}
+
+.middle__section__bigbox {
+    display: flex;
+}
+
+.middle__section__hr {
+    color: #E6E6E6;
+    height: 1px;
+    margin-top: 65px;
+}
+
+
+.featured__title {
+    font-weight: 400;
+    font-size: 10px;
+    font-family: Libre Franklin, sans-serif;
+    color: #999999;
+    margin-top: 90px;
+    margin-left: 90px;
+}
+
+.featured__section__box img {
+    width: 285px;
+    height: 187px;
+    margin-top: 30px;
+    margin-left: 90px;
+}
+
+.featured__section__title {
+    color: #999999;
+    font-weight: 400;
+    font-size: 10px;
+    font-family: Libre Franklin, sans-serif;
+    margin-top: 24px;
+    margin-left: 90px;
+}
+
+.featured__section__text {
+    font-weight: 400;
+    font-size: 20px;
+    font-family: Tenor Sans, sans-serif;
+    color: #000000;
+    margin-top: 18px;
+    margin-left: 90px;
+    width: 290px;
+}
+
+.featured__section__lord {
+    font-weight: 700;
+    font-size: 10px;
+    font-family: Libre Franklin, sans-serif;
+    color: black;
+    margin-top: 15px;
+    margin-left: 90px;
+}
+
+.featured__section__bigbox {
+    display: flex;
+}
+
+
+.featured__section__button {
+    width: 205px;
+    height: 54px;
+    font-weight: 400;
+    font-size: 10px;
+    font-family: Libre Franklin, sans-serif;
+    margin-left: 735px;
+    margin-top: 86px;
+}
+
+.featured__section__button:hover {
+    background-color: hotpink;
+    transition: 2s;
+}
+
+.featured__section__hr {
+    color: #E6E6E6;
+    height: 1px;
+    margin-top: 90px;
+}
+
+.foot__section__title {
+    font-weight: 400;
+    font-size: 10px;
+    font-family: Libre Franklin, sans-serif;
+    margin-left: 120px;
+    margin-top: 90px;
+    color: #666666;
+}
+
+.foot__section__boxtitle {
+    font-weight: 400;
+    font-size: 10px;
+    font-family: Libre Franklin, sans-serif;
+    margin-left: 120px;
+    color: #666666;
+    margin-top: 25px;
+}
+
+.foot__section__box img {
+    width: 590px;
+    height: 387px;
+    margin-left: 120px;
+    margin-top: 30px;
+}
+
+.foot__section__text {
+    font-weight: 400;
+    font-size: 19px;
+    font-family: Tenor Sans, sans-serif;
+    margin-left: 120px;
+    margin-top: 18px;
+    width: 515px;
+}
+
+.foot__section__lord {
+    font-weight: 700;
+    font-size: 10px;
+    font-family: Libre Franklin, sans-serif;
+    color: black;
+    margin-top: 15px;
+    margin-left: 120px;
+}
+
+.foot__section__bigbox {
+    display: flex;
+}
+
+
+.last__section {
+    background-color: black;
+    height: 617px;
+    margin-top: 90px;
+}
+
+.last__section__box {
+    display: flex;
+}
+
+.last__section__box img {
+    width: 135px;
+    height: 17px;
+    margin-top: 93px;
+    margin-left: 120px;
+}
+
+.last__section__title {
+    color: #666666;
+    margin-left: 15px;
+    margin-top: 100px;
+    font-weight: 400;
+    font-size: 10px;
+    font-family: Libre Franklin, sans-serif;
+}
+
+.last__section__hr {
+    background-color: #4D4D4D;
+    height: 1px;
+    width: 1200px;
+    margin-top: 60px;
+    margin-left: 120px;
+}
+
+.last__section {
+    color: white;
+}
+
+.last__section__helpbox {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
